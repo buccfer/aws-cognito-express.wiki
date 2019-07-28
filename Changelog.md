@@ -1,3 +1,6 @@
+## v1.3.0
+Add google analytics to documentation.
+
 ## v1.2.0
 Add tutorials and release to NPM.
 
