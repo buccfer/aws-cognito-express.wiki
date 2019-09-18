@@ -1,3 +1,7 @@
+## v1.4.0
+- Update dependencies to the latest version.
+- Add support for Node.js v12.
+
 ## v1.3.0
 Add google analytics to documentation.
 
