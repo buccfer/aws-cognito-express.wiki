@@ -1,3 +1,9 @@
+## v1.6.0
+- Fix tests using nockjs.
+
+## v1.5.0
+- Fix version for better-docs to avoid peer dependencies warning.
+
 ## v1.4.0
 - Update dependencies to the latest version.
 - Add support for Node.js v12.
