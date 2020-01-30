@@ -1,3 +1,6 @@
+## v2.0.0
+- Update dependencies to the latest version.
+
 ## v1.6.0
 - Fix tests using nockjs.
 
